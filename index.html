@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>My Study Notes</title>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;600&family=Lora:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --bg:        #f5f2eb;
+      --ink:       #1a1710;
+      --muted:     #7a7465;
+      --accent:    #c94f2c;
+      --line:      #dedad2;
+      --tag-bg:    #e8e4da;
+    }
+
+    /**, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }*/
+
+    body {
+      background: var(--bg);
+      color: var(--ink);
+      font-family: serif;
+      min-height: 100vh;
+      /*padding: 3rem 1.5rem 6rem;*/
+    }
+
+    /* ── Header ── */
+    header {
+      max-width: 1080px;
+      margin: 0 auto 3.5rem;
+      border-bottom: 2px solid var(--ink);
+      padding-bottom: 1.25rem;
+    }
+    header h1 {
+      font-family: monospace;
+      font-size: clamp(1.6rem, 4vw, 2.4rem);
+      font-weight: 600;
+      letter-spacing: -0.5px;
+      line-height: 1.1;
+    }
+    header h1 span { color: var(--accent); }
+    header p {
+      font-size: 0.85rem;
+      font-family: monospace;
+      color: var(--muted);
+      margin-top: 0.5rem;
+    }
+
+    /* ── Main layout ── */
+    main {
+      max-width: 1080px;
+      margin: 0 auto;
+    }
+
+    /* ── Subject section ── */
+    .subject {
+      margin-bottom: 2.8rem;
+    }
+    .subject-header {
+      display: flex;
+      align-items: baseline;
+      gap: 0.75rem;
+      margin-bottom: 0.9rem;
+    }
+    .subject-title {
+      font-family: monospace;
+      font-size: 0.7rem;
+      font-weight: 600;
+      text-transform: uppercase;
+      letter-spacing: 2px;
+      color: var(--muted);
+    }
+    .subject-line {
+      flex: 1;
+      height: 1px;
+      background: var(--line);
+    }
+
+    /* ── Topic list ── */
+    .topics {
+      display: flex;
+      flex-direction: column;
+      gap: 0;
+    }
+    .topic {
+      display: flex;
+      align-items: baseline;
+      gap: 1rem;
+      padding: 0.6rem 0;
+      border-bottom: 1px solid var(--line);
+      cursor: default;
+      transition: background 0.1s;
+    }
+    .topic:first-child { border-top: 1px solid var(--line); }
+    .topic:hover { background: rgba(0,0,0,0.025); }
+
+    .topic-name {
+      font-size: 1.05rem;
+      font-weight: 400;
+      flex: 1;
+      line-height: 1.4;
+      color: var(ink);
+    }
+    .topic-name em {
+      font-style: italic;
+      color: var(--muted);
+      font-size: 0.88rem;
+    }
+
+    .tags {
+      display: flex;
+      gap: 0.35rem;
+      flex-wrap: wrap;
+      justify-content: flex-end;
+    }
+    .tag {
+      font-family: monospace;
+      font-size: 0.65rem;
+      background: var(--tag-bg);
+      color: var(--muted);
+      padding: 0.15rem 0.45rem;
+      border-radius: 2px;
+      white-space: nowrap;
+    }
+
+    /* ── Footer hint ── */
+    footer {
+      max-width: 1080px;
+      margin: 4rem auto 0;
+      font-family: monospace;
+      font-size: 0.72rem;
+      color: var(--muted);
+      border-top: 1px solid var(--line);
+      padding-top: 1rem;
+      display: flex;
+      justify-content: space-between;
+    }
+    footer kbd {
+      background: var(--tag-bg);
+      border: 1px solid var(--line);
+      border-radius: 3px;
+      padding: 0.1rem 0.35rem;
+      font-family: monospace;
+      font-size: 0.7rem;
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>Study <span>Notes</span></h1>
+  <p>Topics I've studied &amp; made notes on — use Ctrl+F to find anything</p>
+</header>
+
+<main>
+
+  <!-- ══ MATHEMATICS ══ -->
+  <section class="subject">
+    <div class="subject-header">
+      <span class="subject-title">Machine Learning</span>
+      <div class="subject-line"></div>
+    </div>
+    <div class="topics">
+      <div class="topic">
+        <a href='https://medium.com/@udbhav_rohatgi/random-state-42-52340fa6ff79?postPublishedType=repub' target="_blank">
+          <span class="topic-name"> random state = 42 <em> model training, train test split</em></span>
+        </a>
+        <div class="tags"><span class="tag"></span></div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <span>Press <kbd>Ctrl</kbd>+<kbd>F</kbd> to search any topic</span>
+</footer>
+
+</body>
+</html>
